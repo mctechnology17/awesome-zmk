@@ -519,6 +519,7 @@ Wired - Seeed XIAO Interconnect (RP2040 and others)
 * [Typeracer](https://play.typeracer.com/) - The award-winning online typing competition, TypeRacer, allows people to race each-other by typing quotes from books, movies, and songs. It is the first multiplayer typing game on the web.
 * [Monkeytype](https://monkeytype.com/) - Monkeytype is a minimalistic and customizable typing test.
 * [keybr](https://www.keybr.com/) - This web application will help you to learn touch typing which means typing through muscle memory without using your eyesight to find the keys. With multiplayer typing game on the web
+* [TypingTest.one](https://typingtest.one/typing-practice/) - Free touch typing drills (home row, top and bottom row, numbers) with an on-screen keyboard that shows the next key and finger, plus a weak-keys mode.
 
 ## Keyboard News
 * [kbd.news](https://kbd.news/) - KBD.news is a blog and newsletter on DIY mechanical keyboards. A hand-picked selection of posts from a keyboard enthusiast's perspective
