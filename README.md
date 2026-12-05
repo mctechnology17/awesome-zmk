@@ -574,6 +574,8 @@ you, the best way to help is to follow and subscribe:
 
 News and community: [Telegram](https://t.me/mctechnology17) · [Discord](https://discord.gg/7zs2fezBbv)
 
+If you want to support it directly: [GitHub Sponsors](https://github.com/sponsors/mctechnology17) · [PayPal](https://www.paypal.me/mctechnology17)
+
 I make videos about split keyboards, ZMK and open source (in Spanish, long
 videos with English subtitles). Every follow and every subscription helps me a
 lot and keeps me motivated to bring more to the open source community.
