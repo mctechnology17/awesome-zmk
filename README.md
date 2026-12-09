@@ -309,6 +309,7 @@ ZSWatch - Zephyr Smartwatch:
 * [Jestar342/nice-view-spacemarine](https://github.com/Jestar342/nice-view-spacemarine) - This is a base repo to help anyone get started creating their own images/animations for their nice!view.
 * [kevinpastor/nice-view-elemental](https://github.com/kevinpastor/nice-view-elemental) - A bold while minimalistic interface for your keyboard's display
 * [LostQuasar/zmk-component-adafruit-sharp](https://github.com/LostQuasar/zmk-component-adafruit-sharp) - Adafruit 144x168px SHARP Memory LCD Module for ZMK
+* [matthewwalk/nice-view-eye](https://github.com/matthewwalk/nice-view-eye) - A nice!view status screen based on nice-view-gem: the last pressed key, Bluetooth profiles as eyes, and an animated eye on the peripheral. Swap the art, icons and font from a manifest, with no C changes.
 
 #### Dongles Modules
 > NOTE
@@ -398,6 +399,7 @@ ZSWatch - Zephyr Smartwatch:
 * [javl/image2cpp](https://javl.github.io/image2cpp/) - image2cpp is a simple tool to change images into byte arrays (or arrays back into images) for use with (monochrome) displays such as OLEDs on your Arduino or Raspberry Pi.
 * [joric/qle (QMK Logo Editor)](https://joric.github.io/qle/) - QMK Logo Editor is a lightweight web editor for creating and exporting small monochrome logos / glyphs for keyboard OLEDs.
 * [notisrac/FileToCArray](https://notisrac.github.io/FileToCArray/) - Coverts any file to a C style array. (It can also do image color format and size coversion)
+* [nice-view-eye pixel editor](https://matthewwalk.github.io/nice-view-eye/) - A 1-bit pixel editor in the browser with animation frames, onion skin and a duration for each frame. Opens and saves PNG and animated GIF art for the nice!view.
 
 
 ### RAW HID Host
