@@ -277,6 +277,7 @@ ZSWatch - Zephyr Smartwatch:
 * [englmaxi/zmk-config](https://github.com/englmaxi/zmk-config/tree/main/boards/shields/led_indicator) - single LED indicator widget based on [caksoylar/zmk-rgbled-widget](https://github.com/caksoylar/zmk-rgbled-widget)
 * [4mplelab/zmk-feature-charge-indicator](https://github.com/4mplelab/zmk-feature-charge-indicator) - A ZMK feature module to indicate battery charging status on an RGB LED, designed to coexist with the `rgbled_widget`
 * [aroum/zmk-kabarga](https://github.com/aroum/zmk-kabarga) - This project features the implementation of an LED status indicator. A similar indicator approach is utilized across many of my other projects (fEnki, mEnki, gbEnki, yolochka, etc.).
+* [akira-toriyama/zmk-vfx-lantern](https://github.com/akira-toriyama/zmk-vfx-lantern) - ZMK module for per-key RGB lighting and key-press effects, lit on USB power and dark on battery, for Bluetooth splits and one-piece keyboards.
 
 #### Drivers Others
 * [badjeff/zmk-adns9800-driver](https://github.com/badjeff/zmk-adns9800-driver) - ADNS9800 sensor driver.
@@ -326,6 +327,7 @@ ZSWatch - Zephyr Smartwatch:
 * [rschenk/zmk-component-raytac-dongle](https://github.com/rschenk/zmk-component-raytac-dongle) - ZMK module to support the Raytac MDBT50Q-RX USB key as a dongle
   * [Please read the section "Caveat: Buy One With A UF2 Bootloader Installed"](https://github.com/rschenk/zmk-component-raytac-dongle?tab=readme-ov-file#caveat-buy-one-with-auf2-bootloader-installed)
 * [alex-shattu/zmk-dongle-keymap-sysmon](https://github.com/alex-shattu/zmk-dongle-keymap-sysmon) - Keymap display and host system monitor on one 240x240 ST7789V panel, with macOS/Linux daemons feeding CPU, RAM, disk and network over USB serial
+* [akira-toriyama/zmk-vfx-beacon](https://github.com/akira-toriyama/zmk-vfx-beacon) - ZMK module for a Prospector that shows a keyboard's battery as an HP bar under a sprite without connecting to the keyboard, with the broadcaster for the keyboard's side.
 
 ##### Dongles Design
 * [carrefinho/prospector](https://github.com/carrefinho/prospector) - Desktop ZMK Dongle with color 1.69-inch IPS LCD screen with curved cover glass screen
